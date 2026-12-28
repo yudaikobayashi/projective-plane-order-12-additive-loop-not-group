@@ -1,0 +1,40 @@
+12-24 07:43 pipeline start (pid 1848540)
+12-24 07:44 pipeline start (pid 1848555)
+12-24 15:52 A4 chunk 0: final solve without assumptions: 20 (20 = UNSAT), cpu 37555.1 s ; drat-trim: s VERIFIED
+12-24 15:56 A4 chunk 0: final solve without assumptions: 20 (20 = UNSAT), cpu 37555.1 s ; drat-trim: s VERIFIED
+12-24 16:06 A4 chunk 1: final solve without assumptions: 20 (20 = UNSAT), cpu 37838.2 s ; drat-trim: s VERIFIED
+12-24 16:08 A4 chunk 1: final solve without assumptions: 20 (20 = UNSAT), cpu 37838.2 s ; drat-trim: s VERIFIED
+12-24 16:21 A4 chunk 2: final solve without assumptions: 20 (20 = UNSAT), cpu 38221.3 s ; drat-trim: s VERIFIED
+12-24 16:24 A4 chunk 2: final solve without assumptions: 20 (20 = UNSAT), cpu 38221.3 s ; drat-trim: s VERIFIED
+12-24 16:34 A4 chunk 3: final solve without assumptions: 20 (20 = UNSAT), cpu 37163.9 s ; drat-trim: s VERIFIED
+12-24 16:41 A4 chunk 3: final solve without assumptions: 20 (20 = UNSAT), cpu 37163.9 s ; drat-trim: s VERIFIED
+12-24 16:49 A4 chunk 4: final solve without assumptions: 20 (20 = UNSAT), cpu 37596.1 s ; drat-trim: s VERIFIED
+12-24 16:55 A4 chunk 4: final solve without assumptions: 20 (20 = UNSAT), cpu 37596.1 s ; drat-trim: s VERIFIED
+12-24 17:00 A4 chunk 5: final solve without assumptions: 20 (20 = UNSAT), cpu 37745.1 s ; drat-trim: s VERIFIED
+12-24 17:00 A4 no-symmetry chunks all checked
+12-24 17:05 A4 chunk 5: final solve without assumptions: 20 (20 = UNSAT), cpu 37745.1 s ; drat-trim: s VERIFIED
+12-24 17:06 A4 no-symmetry chunks all checked
+12-24 18:12 D6 stars 1158678 (old records: 1,158,678)
+D6 |Aut G| = 12  |H| = 72
+stars 1158678 orbits 17415D6 |Aut G| = 12  |H| = 72
+stars 1158678 orbits 17415
+chunks/D6reps_0 stars 2903
+chunks/D6reps_1 stars 2903
+chunks/D6reps_2 stars 2903
+chunks/D6reps_3 stars 2902
+chunks/D6reps_4 stars 2902
+chunks/D6reps_3 stars 2902
+chunks/D6reps_4 stars 2902
+chunks/D6reps_5 stars 2902
+12-25 07:16 D6 reps chunk 0:  s ; drat-trim: s VERIFIED
+12-25 07:18 D6 reps chunk 0:  s ; drat-trim: s VERIFIED
+12-25 07:28 D6 reps chunk 1: final solve without assumptions: 20 (20 = UNSAT), cpu 40980.3 s ; drat-trim: s VERIFIED
+12-25 07:30 D6 reps chunk 1: final solve without assumptions: 20 (20 = UNSAT), cpu 40980.3 s ; drat-trim: s VERIFIED
+12-25 07:40 D6 reps chunk 2: final solve without assumptions: 20 (20 = UNSAT), cpu 42193.6 s ; drat-trim: s VERIFIED
+12-25 07:44 D6 reps chunk 2: final solve without assumptions: 20 (20 = UNSAT), cpu 42193.6 s ; drat-trim: s VERIFIED
+12-25 07:54 D6 reps chunk 3: 1731.3 s ; drat-trim: s VERIFIED
+12-25 07:55 D6 reps chunk 3: 1731.3 s ; drat-trim: s VERIFIED
+12-25 08:05 D6 reps chunk 4: final solve without assumptions: 20 (20 = UNSAT), cpu 40897.8 s ; drat-trim: s VERIFIED
+12-25 08:08 D6 reps chunk 4: final solve without assumptions: 20 (20 = UNSAT), cpu 40897.8 s ; drat-trim: s VERIFIED
+12-25 08:18 D6 reps chunk 5: final solve without assumptions: 20 (20 = UNSAT), cpu 42693.3 s ; drat-trim: s VERIFIED
+12-25 08:20 D6 reps chunk 5: final solve without assumptions: 20 (20 = UNSAT), cpu 42693.3 s ; drat-trim: s VERIFIED

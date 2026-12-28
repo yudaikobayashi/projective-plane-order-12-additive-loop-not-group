@@ -1,0 +1,6 @@
+*.exe
+__pycache__/
+*.tasks
+*.npy
+*.prog
+implementation-1/tr/

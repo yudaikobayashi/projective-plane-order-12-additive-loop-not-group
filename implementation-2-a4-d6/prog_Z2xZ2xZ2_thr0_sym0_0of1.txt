@@ -1,0 +1,8 @@
+branch 0 stars 1 nodes 7 pruned 0 sec 0.0 degpass 1 pruneddeg 0 hist 42:1 END
+branch 1 stars 1 nodes 7 pruned 0 sec 0.0 degpass 1 pruneddeg 0 hist 42:1 END
+branch 2 stars 1 nodes 7 pruned 0 sec 0.0 degpass 1 pruneddeg 0 hist 42:1 END
+branch 3 stars 1 nodes 7 pruned 0 sec 0.0 degpass 1 pruneddeg 0 hist 42:1 END
+branch 4 stars 1 nodes 7 pruned 0 sec 0.0 degpass 1 pruneddeg 0 hist 42:1 END
+branch 5 stars 1 nodes 7 pruned 0 sec 0.0 degpass 1 pruneddeg 0 hist 42:1 END
+branch 6 stars 1 nodes 7 pruned 0 sec 0.0 degpass 1 pruneddeg 0 hist 42:1 END
+branch 7 stars 1 nodes 7 pruned 0 sec 0.0 degpass 1 pruneddeg 0 hist 42:1 END

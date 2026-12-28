@@ -1,0 +1,4 @@
+0 UNSAT cand=1466 time=0
+1 UNSAT cand=1480 time=0
+2 UNSAT(item without option) cand=383 time=0
+3 UNSAT(item without option) cand=41 time=0

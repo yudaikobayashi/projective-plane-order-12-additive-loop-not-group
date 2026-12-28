@@ -1,0 +1,1 @@
+DONE case=1 nodes=79594 allstars=949 maxC=160 stars_passing_count=948 survivors=0

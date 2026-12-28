@@ -1,0 +1,5 @@
+# COUNTONLY=1 T0OVR=189 ./plane3c.exe tables/Z2xZ6.txt tr/Z2xZ6.txt orb/Z2xZ6_rank.txt 0 <this file>   (run 2026-12-29)
+# all stars at O containing transversal 189 (0-based line of tr/Z2xZ6.txt), no orbit restriction, no pruning: allstars
+NT=198144 orbits=52 case=0 r0=0 t0=189 n0=16512
+RESULT case=0 nodes=287578032 allstars=3789619 maxC=0 stars_passing_count=0 survivors=0
+DONE case=0 nodes=287578032 allstars=3789619 maxC=0 stars_passing_count=0 survivors=0

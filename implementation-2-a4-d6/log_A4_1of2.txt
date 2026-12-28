@@ -1,0 +1,3 @@
+group A4 n=12 transversals 46080 through_O 3840 not_through_O 42240
+top branches 376 (this part: i%2==1), W=660 LW=60 need=110 thr=0
+part done

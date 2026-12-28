@@ -1,0 +1,36 @@
+cube 1/2903 unsat, cpu 36.2 s
+cube 2/2903 unsat, cpu 59.4 s
+cube 3/2903 unsat, cpu 86.9 s
+cube 4/2903 unsat, cpu 101.2 s
+cube 5/2903 unsat, cpu 101.8 s
+cube 6/2903 unsat, cpu 107.6 s
+cube 7/2903 unsat, cpu 135.4 s
+cube 8/2903 unsat, cpu 151.0 s
+cube 9/2903 unsat, cpu 155.8 s
+cube 10/2903 unsat, cpu 156.5 s
+cube 11/2903 unsat, cpu 197.0 s
+cube 12/2903 unsat, cpu 211.4 s
+cube 13/2903 unsat, cpu 212.1 s
+cube 14/2903 unsat, cpu 226.2 s
+cube 15/2903 unsat, cpu 234.8 s
+cube 16/2903 unsat, cpu 254.0 s
+cube 17/2903 unsat, cpu 254.6 s
+cube 18/2903 unsat, cpu 255.1 s
+cube 19/2903 unsat, cpu 259.1 s
+cube 20/2903 unsat, cpucube 201/2903 unsat, cpu 2172.7 s
+cube 401/2903 unsat, cpu 4477.5 s
+cube 601/2903 unsat, cpu 6763.6 s
+cube 801/2903 unsat, cpu 8380.2 s
+cube 1001/2903 unsat, cpu 10776.6 s
+cube 1201/2903 unsat, cpu 13051.3 s
+cube 1401/2903 unsat, cpu 14677.7 s
+cube 1601/2903 unsat, cpu 17202.6 s
+cube 1801/2903 unsat, cpu 20037.6 s
+cube 2001/2903 unsat, cpu 27104.9 s
+cube 2201/2903 unsat, cpu 32238.8 s
+cube 2401/2903 unsat, cpu 36023.7 s
+cube 2601/2903 unsat, cpu 39116.1 s
+cube 2801/2903 unsat, cpu 41774.7 s
+cube 2903/2903 unsat, cpu 42942.7 s
+final solve without assumptions: 20 (20 = UNSAT), cpu 42960.4 s
+980.3 s

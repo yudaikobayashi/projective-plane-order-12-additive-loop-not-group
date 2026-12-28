@@ -1,0 +1,41 @@
+diff --git a/src/file.cpp b/src/file.cpp
+index 9a9b590..8976bee 100644
+--- a/src/file.cpp
++++ b/src/file.cpp
+@@ -184,7 +184,7 @@ FILE *File::read_file (Internal *internal, const char *path) {
+ 
+ FILE *File::write_file (Internal *internal, const char *path) {
+   MSG ("opening file to write '%s'", path);
+-  return open_file (internal, path, "w");
++  return open_file (internal, path, "wb");
+ }
+ 
+ /*------------------------------------------------------------------------*/
+diff --git a/drat-trim.c b/drat-trim.c
+index cf8a676..ab7adc6 100644
+--- a/drat-trim.c
++++ b/drat-trim.c
+@@ -1422,12 +1422,12 @@ int main (int argc, char** argv) {
+     else {
+       tmp++;
+       if (tmp == 1) {
+-        S.inputFile = fopen (argv[1], "r");
++        S.inputFile = fopen (argv[1], "rb");
+         if (S.inputFile == NULL) {
+           printf ("\rc error opening \"%s\".\n", argv[i]); return ERROR; } }
+ 
+       else if (tmp == 2) {
+-        S.proofFile = fopen (argv[2], "r");
++        S.proofFile = fopen (argv[2], "rb");
+         if (S.proofFile == NULL) {
+           printf ("\rc error opening \"%s\".\n", argv[i]); return ERROR; }
+ 
+@@ -1456,7 +1456,7 @@ int main (int argc, char** argv) {
+               S.binMode = 1; break; } } }
+         fclose (S.proofFile);
+         if (S.binMode == -1) S.binMode = 0;
+-        S.proofFile = fopen (argv[2], "r");
++        S.proofFile = fopen (argv[2], "rb");
+         if (S.proofFile == NULL) {
+           printf ("\rc error opening \"%s\".\n", argv[i]); return ERROR; } } } }
+ 

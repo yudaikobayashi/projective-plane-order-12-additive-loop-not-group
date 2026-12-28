@@ -1,0 +1,1 @@
+est stars=7.2976e+09  est star-tree nodes=5.5594e+11

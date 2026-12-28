@@ -1,0 +1,27 @@
+branch 0 stars 64 nodes 232 pruned 0 sec 0.0 degpass 1 pruneddeg 0 hist 30:6 34:2 40:15 45:12 46:14 48:3 52:6 55:4 64:1 94:1 END
+branch 1 stars 3 nodes 54 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 2 stars 14 nodes 100 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 45:3 46:4 49:1 55:2 64:3 67:1 END
+branch 3 stars 3 nodes 56 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 4 stars 3 nodes 55 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 5 stars 14 nodes 100 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 45:3 46:4 49:1 55:2 64:3 67:1 END
+branch 6 stars 3 nodes 55 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 7 stars 3 nodes 52 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 8 stars 3 nodes 55 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 9 stars 3 nodes 53 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 10 stars 3 nodes 53 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 11 stars 3 nodes 55 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 12 stars 14 nodes 102 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 45:3 46:4 49:1 55:2 64:3 67:1 END
+branch 13 stars 14 nodes 102 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 45:3 46:4 49:1 55:2 64:3 67:1 END
+branch 14 stars 3 nodes 55 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 15 stars 3 nodes 53 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 16 stars 64 nodes 232 pruned 0 sec 0.0 degpass 1 pruneddeg 0 hist 30:6 34:2 40:15 45:12 46:14 48:3 52:6 55:4 64:1 94:1 END
+branch 17 stars 3 nodes 55 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 18 stars 3 nodes 53 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 19 stars 3 nodes 53 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 20 stars 3 nodes 55 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 21 stars 14 nodes 101 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 45:3 46:4 49:1 55:2 64:3 67:1 END
+branch 22 stars 3 nodes 54 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 23 stars 3 nodes 53 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 24 stars 64 nodes 232 pruned 0 sec 0.0 degpass 1 pruneddeg 0 hist 30:6 34:2 40:15 45:12 46:14 48:3 52:6 55:4 64:1 94:1 END
+branch 25 stars 3 nodes 55 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 40:2 45:1 END
+branch 26 stars 14 nodes 101 pruned 0 sec 0.0 degpass 0 pruneddeg 0 hist 45:3 46:4 49:1 55:2 64:3 67:1 END

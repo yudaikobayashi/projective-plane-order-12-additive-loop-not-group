@@ -1,0 +1,27 @@
+== Z2^3
+stars=8 nodes=57
+RESULT case=0 nodes=57 allstars=8 maxC=42 stars_passing_count=8 survivors=8
+== D4
+stars=4 nodes=41
+RESULT case=0 nodes=37 allstars=0 maxC=0 stars_passing_count=0 survivors=0
+== Q8
+stars=28 nodes=141
+RESULT case=0 nodes=113 allstars=0 maxC=0 stars_passing_count=0 survivors=0
+== Z2xZ4
+stars=0 nodes=17
+RESULT case=0 nodes=17 allstars=0 maxC=0 stars_passing_count=0 survivors=0
+== Z3^2
+stars=1910 nodes=8740
+RESULT case=0 nodes=8740 allstars=1910 maxC=256 stars_passing_count=758 survivors=175
+== Z9
+stars=330 nodes=2277
+RESULT case=0 nodes=2277 allstars=330 maxC=94 stars_passing_count=30 survivors=0
+== A4
+stars=31404 nodes=47691088
+RESULT case=0 nodes=47691088 allstars=31404 maxC=144 stars_passing_count=696 survivors=0
+== Z12
+n=12 normalized transversals=0
+stars=0 nodes=1
+== Dic3
+n=12 normalized transversals=0
+stars=0 nodes=1

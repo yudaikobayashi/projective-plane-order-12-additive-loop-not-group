@@ -1,0 +1,7 @@
+c topTable reallocation from 1024 to 1536
+c increasing the number of buckets from 1024 to 1536
+c parsed a formula with 3079835 variables and 9104031 clauses
+c VERIFIED
+c allocated 1536 40968139 30798350
+c Added clauses = 9104426.  Deleted clauses = 9100490.  Max live clauses = 9104031
+c verification time = 150.68 secs

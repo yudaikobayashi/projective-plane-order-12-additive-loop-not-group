@@ -1,0 +1,19 @@
+gen.py  Z3: SATISFIABLE; checkmodel.py: Z3 OK: 2 MOLS of order 3 (affine plane containing the Cayley 3-net)
+gen.py  Z2^2: SATISFIABLE; checkmodel.py: Z2^2 OK: 3 MOLS of order 4 (affine plane containing the Cayley 3-net)
+gen.py  Z4: UNSATISFIABLE; drat-trim: s VERIFIED
+gen.py  Z5: SATISFIABLE; checkmodel.py: Z5 OK: 4 MOLS of order 5 (affine plane containing the Cayley 3-net)
+gen.py  Z6: UNSATISFIABLE; drat-trim: s VERIFIED
+gen.py  S3: UNSATISFIABLE; drat-trim: s VERIFIED
+gen.py  Z7: SATISFIABLE; checkmodel.py: Z7 OK: 6 MOLS of order 7 (affine plane containing the Cayley 3-net)
+gen.py  Z8: UNSATISFIABLE; drat-trim: s VERIFIED
+gen.py  Z2^3: SATISFIABLE; checkmodel.py: Z2^3 OK: 7 MOLS of order 8 (affine plane containing the Cayley 3-net)
+gen.py  D4: UNSATISFIABLE; drat-trim: s VERIFIED
+gen.py  Q8: UNSATISFIABLE; drat-trim: s VERIFIED
+gen.py  Z2xZ4: UNSATISFIABLE; drat-trim: s VERIFIED
+gen.py  Z3^2: SATISFIABLE; checkmodel.py: Z3^2 OK: 8 MOLS of order 9 (affine plane containing the Cayley 3-net)
+gen.py  Z9: UNSATISFIABLE; drat-trim: s VERIFIED
+gen2.py Z7: SATISFIABLE; checkmodel2.py: Z7 OK: affine plane of order 7 with 56 lines
+gen2.py Z2^3: SATISFIABLE; checkmodel2.py: Z2^3 OK: affine plane of order 8 with 72 lines
+gen2.py D4: UNSATISFIABLE; drat-trim: s VERIFIED
+gen2.py Z3^2: SATISFIABLE; checkmodel2.py: Z3^2 OK: affine plane of order 9 with 90 lines
+gen2.py Z9: UNSATISFIABLE; drat-trim: s VERIFIED
