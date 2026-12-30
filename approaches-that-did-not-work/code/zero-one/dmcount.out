@@ -1,0 +1,5 @@
+orthomorphisms 16512 data verified on a sample
+c=1 (4-net inf+3 rows): #common neighbours -> #nets [(0, 3576), (2, 3672), (3, 2592), (4, 864), (5, 1296), (6, 1512), (7, 864), (8, 792), (9, 432), (12, 648), (16, 144), (32, 108), (48, 12)]  needed >= 9
+c=2 (5-net inf+4 rows): [(0, 20880), (1, 3456), (2, 6912), (5, 576), (6, 288), (8, 144)]  needed >= 8
+c=3 (6-net inf+5 rows): [(0, 1920), (1, 5760)]  needed >= 7
+c=4 (7-net inf+6 rows): [(0, 1440)]  needed >= 6

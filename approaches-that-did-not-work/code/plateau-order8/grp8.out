@@ -1,0 +1,145 @@
+class 0
+ depth 0
+   alive-to 8 closed 14 open 0 pend2 0  |group| 8 : x1
+   open>0 nodes (full?,|group|): {}
+ depth 1
+   alive-to 2 closed 14 open 0 pend2 6  |group| 20001 : x24
+   alive-to 3 closed 14 open 0 pend2 6  |group| 20001 : x72
+   alive-to 4 closed 14 open 0 pend2 6  |group| 20001 : x16
+   alive-to 4 closed 16 open 0 pend2 12  |group| 20001 : x50
+   alive-to 5 closed 16 open 0 pend2 12  |group| 20001 : x6
+   alive-to 8 closed 14 open 0 pend2 0  |group| 20001 : x64
+   alive-to 8 closed 28 open 0 pend2 0  |group| 504 : x8
+   open>0 nodes (full?,|group|): {}
+ depth 2
+   alive-to 2 closed 14 open 0 pend2 18  |group| 20001 : x16
+   alive-to 2 closed 16 open 0 pend2 24  |group| 20001 : x48
+   alive-to 2 closed 18 open 0 pend2 24  |group| 20001 : x64
+   alive-to 2 closed 28 open 0 pend2 6  |group| 20001 : x64
+   alive-to 3 closed 18 open 0 pend2 24  |group| 20001 : x8
+   alive-to 3 closed 28 open 0 pend2 6  |group| 20001 : x64
+   alive-to 3 closed 30 open 0 pend2 12  |group| 20001 : x128
+   alive-to 4 closed 18 open 0 pend2 24  |group| 20001 : x24
+   alive-to 4 closed 30 open 0 pend2 12  |group| 20001 : x56
+   alive-to 5 closed 30 open 0 pend2 12  |group| 20001 : x8
+   alive-to 8 closed 14 open 0 pend2 12  |group| 20001 : x64
+   alive-to 8 closed 42 open 0 pend2 0  |group| 504 : x8
+   alive-to 8 closed 42 open 0 pend2 0  |group| 20001 : x24
+   open>0 nodes (full?,|group|): {(False, 20001): 1160}
+ depth 3
+   alive-to 3 closed 44 open 0 pend2 12  |group| 20001 : x144
+   alive-to 4 closed 44 open 0 pend2 12  |group| 20001 : x48
+   alive-to 8 closed 16 open 0 pend2 30  |group| 20001 : x64
+   alive-to 8 closed 56 open 0 pend2 0  |group| 504 : x8
+   alive-to 8 closed 56 open 0 pend2 0  |group| 20001 : x56
+   open>0 nodes (full?,|group|): {(False, 20001): 528}
+ depth 4
+   alive-to 4 closed 58 open 0 pend2 12  |group| 20001 : x64
+   alive-to 4 closed 70 open 0 pend2 0  |group| 20001 : x8
+   alive-to 8 closed 22 open 0 pend2 48  |group| 20001 : x64
+   alive-to 8 closed 70 open 0 pend2 0  |group| 504 : x8
+   alive-to 8 closed 70 open 0 pend2 0  |group| 20001 : x56
+   open>0 nodes (full?,|group|): {(False, 20001): 160}
+ depth 5
+   alive-to 8 closed 34 open 0 pend2 60  |group| 20001 : x64
+   alive-to 8 closed 84 open 0 pend2 0  |group| 504 : x8
+   alive-to 8 closed 84 open 0 pend2 0  |group| 20001 : x56
+   open>0 nodes (full?,|group|): {(False, 20001): 16}
+ depth 6
+   alive-to 8 closed 54 open 0 pend2 60  |group| 20001 : x64
+   alive-to 8 closed 98 open 0 pend2 0  |group| 504 : x8
+   alive-to 8 closed 98 open 0 pend2 0  |group| 20001 : x56
+   open>0 nodes (full?,|group|): {}
+ depth 7
+   alive-to 8 closed 84 open 0 pend2 42  |group| 20001 : x64
+   alive-to 8 closed 112 open 0 pend2 0  |group| 504 : x8
+   alive-to 8 closed 112 open 0 pend2 0  |group| 20001 : x56
+   open>0 nodes (full?,|group|): {}
+ depth 8
+   alive-to 8 closed 126 open 0 pend2 0  |group| 504 : x8
+   alive-to 8 closed 126 open 0 pend2 0  |group| 20001 : x120
+   open>0 nodes (full?,|group|): {}
+class 2
+ depth 0
+   alive-to 5 closed 2 open 0 pend2 12  |group| 32 : x1
+   open>0 nodes (full?,|group|): {}
+ depth 1
+   alive-to 2 closed 2 open 0 pend2 18  |group| 20001 : x4
+   alive-to 2 closed 2 open 0 pend2 24  |group| 20001 : x8
+   alive-to 2 closed 4 open 0 pend2 24  |group| 20001 : x12
+   alive-to 3 closed 2 open 0 pend2 24  |group| 20001 : x4
+   alive-to 4 closed 2 open 0 pend2 18  |group| 20001 : x12
+   alive-to 4 closed 16 open 0 pend2 12  |group| 20001 : x1
+   alive-to 5 closed 16 open 0 pend2 12  |group| 20001 : x3
+   open>0 nodes (full?,|group|): {(False, 20001): 88}
+ depth 2
+   alive-to 2 closed 6 open 0 pend2 36  |group| 20001 : x8
+   alive-to 2 closed 18 open 0 pend2 24  |group| 20001 : x16
+   alive-to 4 closed 30 open 0 pend2 12  |group| 20001 : x4
+   alive-to 5 closed 30 open 0 pend2 12  |group| 20001 : x4
+   open>0 nodes (full?,|group|): {(False, 20001): 376}
+ depth 3
+   alive-to 4 closed 44 open 0 pend2 12  |group| 20001 : x6
+   alive-to 5 closed 44 open 0 pend2 12  |group| 20001 : x2
+   open>0 nodes (full?,|group|): {(False, 20001): 60}
+ depth 4
+   alive-to 4 closed 58 open 0 pend2 12  |group| 20001 : x8
+   open>0 nodes (full?,|group|): {(False, 20001): 60}
+ depth 5
+   open>0 nodes (full?,|group|): {(False, 20001): 8}
+ depth 6
+   open>0 nodes (full?,|group|): {}
+class 5
+ depth 0
+   alive-to 8 closed 0 open 0 pend2 0  |group| 20001 : x1
+   open>0 nodes (full?,|group|): {}
+ depth 1
+   alive-to 1 closed 0 open 0 pend2 14  |group| 20001 : x6
+   alive-to 1 closed 2 open 0 pend2 18  |group| 20001 : x2
+   alive-to 2 closed 0 open 0 pend2 12  |group| 20001 : x9
+   alive-to 2 closed 0 open 0 pend2 14  |group| 20001 : x16
+   alive-to 2 closed 0 open 0 pend2 18  |group| 20001 : x7
+   alive-to 2 closed 2 open 0 pend2 16  |group| 20001 : x15
+   alive-to 2 closed 6 open 0 pend2 12  |group| 20001 : x8
+   alive-to 3 closed 0 open 0 pend2 12  |group| 20001 : x3
+   alive-to 3 closed 0 open 0 pend2 14  |group| 20001 : x2
+   alive-to 3 closed 0 open 0 pend2 18  |group| 20001 : x1
+   alive-to 3 closed 2 open 0 pend2 16  |group| 20001 : x3
+   alive-to 3 closed 6 open 0 pend2 12  |group| 20001 : x4
+   alive-to 8 closed 0 open 0 pend2 12  |group| 20001 : x14
+   alive-to 8 closed 14 open 0 pend2 0  |group| 20001 : x2
+   open>0 nodes (full?,|group|): {(False, 20001): 46}
+ depth 2
+   alive-to 2 closed 2 open 0 pend2 30  |group| 20001 : x5
+   alive-to 2 closed 4 open 0 pend2 30  |group| 20001 : x5
+   alive-to 2 closed 8 open 0 pend2 22  |group| 20001 : x5
+   alive-to 2 closed 14 open 0 pend2 18  |group| 20001 : x2
+   alive-to 3 closed 2 open 0 pend2 30  |group| 20001 : x1
+   alive-to 3 closed 4 open 0 pend2 30  |group| 20001 : x1
+   alive-to 3 closed 8 open 0 pend2 22  |group| 20001 : x1
+   alive-to 8 closed 2 open 0 pend2 30  |group| 20001 : x12
+   alive-to 8 closed 14 open 0 pend2 12  |group| 20001 : x4
+   open>0 nodes (full?,|group|): {(False, 20001): 492}
+ depth 3
+   alive-to 8 closed 8 open 0 pend2 48  |group| 20001 : x10
+   alive-to 8 closed 16 open 0 pend2 30  |group| 20001 : x6
+   open>0 nodes (full?,|group|): {(False, 20001): 40}
+ depth 4
+   alive-to 8 closed 20 open 0 pend2 60  |group| 20001 : x8
+   alive-to 8 closed 22 open 0 pend2 48  |group| 20001 : x8
+   open>0 nodes (full?,|group|): {}
+ depth 5
+   alive-to 8 closed 34 open 0 pend2 60  |group| 20001 : x10
+   alive-to 8 closed 40 open 0 pend2 60  |group| 20001 : x6
+   open>0 nodes (full?,|group|): {}
+ depth 6
+   alive-to 8 closed 54 open 0 pend2 60  |group| 20001 : x12
+   alive-to 8 closed 70 open 0 pend2 42  |group| 20001 : x4
+   open>0 nodes (full?,|group|): {}
+ depth 7
+   alive-to 8 closed 84 open 0 pend2 42  |group| 20001 : x14
+   alive-to 8 closed 112 open 0 pend2 0  |group| 20001 : x2
+   open>0 nodes (full?,|group|): {}
+ depth 8
+   alive-to 8 closed 126 open 0 pend2 0  |group| 20001 : x16
+   open>0 nodes (full?,|group|): {}

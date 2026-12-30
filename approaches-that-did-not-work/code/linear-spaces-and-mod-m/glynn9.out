@@ -1,0 +1,20 @@
+k=1: 1 classes, superfigurations 0, t=0.0s
+   counts done, t=0.0s
+k=2: 1 classes, superfigurations 0, t=0.0s
+   counts done, t=0.0s
+k=3: 2 classes, superfigurations 0, t=0.0s
+   counts done, t=0.0s
+k=4: 3 classes, superfigurations 0, t=0.0s
+   counts done, t=0.0s
+k=5: 5 classes, superfigurations 0, t=0.0s
+   counts done, t=0.0s
+k=6: 10 classes, superfigurations 0, t=0.0s
+   counts done, t=0.0s
+k=7: 24 classes, superfigurations 1, t=0.1s
+   counts done, t=0.4s
+k=8: 69 classes, superfigurations 1, t=1.7s
+   counts done, t=8.1s
+k=9: 384 classes, superfigurations 10, t=52.9s
+   counts done, t=516.5s
+saved
+exit 0

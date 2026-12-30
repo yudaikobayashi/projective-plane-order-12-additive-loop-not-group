@@ -1,0 +1,7 @@
+Hall16 plane axioms: True (r,s)= (1, 2)
+Hall16     order 16: Fano rate 0.6356; Desargues agreements among 14: mean 5.507 (null 1), P(c=0,1,2,3,4) [0.018, 0.074, 0.092, 0.104, 0.091], P(c=all) 0.0423
+dualHall16 order 16: Fano rate 0.6321; Desargues agreements among 14: mean 5.518 (null 1), P(c=0,1,2,3,4) [0.018, 0.071, 0.089, 0.106, 0.091], P(c=all) 0.0418
+PG(2,9)    order 9: Fano rate 0.0000; Desargues agreements among 7: mean 7.000 (null 1), P(c=0,1,2,3,4) [0.0, 0.0, 0.0, 0.0, 0.0], P(c=all) 1.0000
+Hall       order 9: Fano rate 0.2052; Desargues agreements among 7: mean 1.735 (null 1), P(c=0,1,2,3,4) [0.251, 0.292, 0.219, 0.101, 0.085], P(c=all) 0.0516
+dualHall   order 9: Fano rate 0.2043; Desargues agreements among 7: mean 1.730 (null 1), P(c=0,1,2,3,4) [0.252, 0.295, 0.215, 0.102, 0.085], P(c=all) 0.0512
+Hughes     order 9: Fano rate 0.1315; Desargues agreements among 7: mean 1.601 (null 1), P(c=0,1,2,3,4) [0.254, 0.311, 0.198, 0.136, 0.056], P(c=all) 0.0182

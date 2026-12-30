@@ -1,0 +1,6 @@
+n 12 seed 1 rainbowPM(0,1) 269
+L1 est 5.586e+11 +- 1.1e+09 (log10 11.75) nonzero 453763/3000000
+L2 est 3.367e+17 +- 1.1e+16 (log10 17.53) nonzero 4228/3000000
+L3 est 0 +- 0 (log10 -99.00) nonzero 0/3000000
+L4 est 0 +- 0 (log10 -99.00) nonzero 0/3000000
+L5 est 0 +- 0 (log10 -99.00) nonzero 0/3000000

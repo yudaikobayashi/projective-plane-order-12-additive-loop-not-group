@@ -1,0 +1,4 @@
+A4 orthomorphisms 3840  #neighbours -> count: [(0, 3840)]
+  nets with >= 9 neighbours: (#neighbours, min max-clique, max max-clique) -> count []  needed 9
+D6 orthomorphisms 6336  #neighbours -> count: [(0, 3312), (2, 2592), (4, 432)]
+  nets with >= 9 neighbours: (#neighbours, min max-clique, max max-clique) -> count []  needed 9

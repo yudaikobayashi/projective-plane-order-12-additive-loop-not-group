@@ -1,0 +1,12 @@
+PG(2,9)   generic Desargues rate 1.0000 (n=104842); per-centre min 1.000 max 1.000; per-axis(line P12P13) min 1.000 max 1.000; centre-on-axis among closed 0.167, among all 0.167
+    per-centre rate histogram: {1.0: 91}
+    per-axis rate histogram: {1.0: 91}
+Hall      generic Desargues rate 0.2905 (n=96623); per-centre min 0.248 max 0.372; per-axis(line P12P13) min 0.249 max 0.570; centre-on-axis among closed 0.182, among all 0.180
+    per-centre rate histogram: {0.25: 2, 0.26: 6, 0.27: 13, 0.28: 24, 0.29: 19, 0.3: 8, 0.31: 8, 0.32: 1, 0.34: 4, 0.35: 2, 0.36: 2, 0.37: 2}
+    per-axis rate histogram: {0.25: 1, 0.26: 5, 0.27: 11, 0.28: 23, 0.29: 19, 0.3: 25, 0.31: 4, 0.32: 1, 0.33: 1, 0.57: 1}
+dualHall  generic Desargues rate 0.2909 (n=96191); per-centre min 0.251 max 0.549; per-axis(line P12P13) min 0.250 max 0.368; centre-on-axis among closed 0.180, among all 0.178
+    per-centre rate histogram: {0.25: 2, 0.26: 2, 0.27: 12, 0.28: 27, 0.29: 18, 0.3: 19, 0.31: 7, 0.32: 3, 0.55: 1}
+    per-axis rate histogram: {0.25: 3, 0.26: 2, 0.27: 18, 0.28: 22, 0.29: 18, 0.3: 12, 0.31: 4, 0.32: 2, 0.33: 1, 0.34: 4, 0.35: 2, 0.36: 2, 0.37: 1}
+Hughes    generic Desargues rate 0.2883 (n=98306); per-centre min 0.257 max 0.337; per-axis(line P12P13) min 0.248 max 0.341; centre-on-axis among closed 0.163, among all 0.168
+    per-centre rate histogram: {0.26: 11, 0.27: 12, 0.28: 17, 0.29: 25, 0.3: 9, 0.31: 7, 0.32: 6, 0.33: 3, 0.34: 1}
+    per-axis rate histogram: {0.25: 3, 0.26: 4, 0.27: 13, 0.28: 20, 0.29: 27, 0.3: 10, 0.31: 6, 0.32: 1, 0.33: 5, 0.34: 2}

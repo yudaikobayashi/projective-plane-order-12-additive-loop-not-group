@@ -1,0 +1,38 @@
+7-net of order 12: orthogonality verified
+p = 3
+  size 1  dim N values [0]  ranks [12]  constants only = 0
+  size 2  dim N values [1]  ranks [23]  constants only = 1
+  size 3  dim N values [2, 3]  ranks [34, 33]  constants only = 2
+  size 4  dim N values [3, 5]  ranks [45, 43]  constants only = 3
+  size 5  dim N values [4, 7]  ranks [56, 53]  constants only = 4
+  size 6  dim N values [5, 9]  ranks [67, 63]  constants only = 5
+  size 7  dim N values [11]  ranks [73]  constants only = 6
+  special triples (dim N = 3): [(0, 1, 2), (0, 1, 3), (0, 1, 4), (0, 1, 5), (0, 1, 6), (0, 2, 3), (0, 2, 4), (0, 2, 5), (0, 2, 6), (0, 3, 4), (0, 3, 5), (0, 3, 6), (0, 4, 5), (0, 4, 6), (0, 5, 6)]
+  size 3 subnets with a non-constant relation: 15 [((0, 1, 2), 3), ((0, 1, 3), 3), ((0, 1, 4), 3), ((0, 1, 5), 3), ((0, 1, 6), 3), ((0, 2, 3), 3), ((0, 2, 4), 3), ((0, 2, 5), 3)]
+  size 4 subnets with a non-constant relation: 20 [((0, 1, 2, 3), 5), ((0, 1, 2, 4), 5), ((0, 1, 2, 5), 5), ((0, 1, 2, 6), 5), ((0, 1, 3, 4), 5), ((0, 1, 3, 5), 5), ((0, 1, 3, 6), 5), ((0, 1, 4, 5), 5)]
+  size 5 subnets with a non-constant relation: 15 [((0, 1, 2, 3, 4), 7), ((0, 1, 2, 3, 5), 7), ((0, 1, 2, 3, 6), 7), ((0, 1, 2, 4, 5), 7), ((0, 1, 2, 4, 6), 7), ((0, 1, 2, 5, 6), 7), ((0, 1, 3, 4, 5), 7), ((0, 1, 3, 4, 6), 7)]
+  size 6 subnets with a non-constant relation: 6 [((0, 1, 2, 3, 4, 5), 9), ((0, 1, 2, 3, 4, 6), 9), ((0, 1, 2, 3, 5, 6), 9), ((0, 1, 2, 4, 5, 6), 9), ((0, 1, 3, 4, 5, 6), 9), ((0, 2, 3, 4, 5, 6), 9)]
+  size 7 subnets with a non-constant relation: 1 [((0, 1, 2, 3, 4, 5, 6), 11)]
+p = 2
+  size 1  dim N values [0]  ranks [12]  constants only = 0
+  size 2  dim N values [1]  ranks [23]  constants only = 1
+  size 3  dim N values [2, 4]  ranks [34, 32]  constants only = 2
+  size 4  dim N values [3, 5, 7]  ranks [45, 43, 41]  constants only = 3
+  size 5  dim N values [4, 6, 10, 12]  ranks [56, 54, 50, 48]  constants only = 4
+  size 6  dim N values [13, 17]  ranks [59, 55]  constants only = 5
+  size 7  dim N values [22]  ranks [62]  constants only = 6
+  special triples (dim N = 3): [(0, 1, 2), (0, 1, 3), (0, 1, 4), (0, 1, 5), (0, 1, 6), (0, 2, 3), (0, 2, 4), (0, 2, 5), (0, 2, 6), (0, 3, 4), (0, 3, 5), (0, 3, 6), (0, 4, 5), (0, 4, 6), (0, 5, 6), (1, 3, 5)]
+  size 3 subnets with a non-constant relation: 16 [((0, 1, 2), 4), ((0, 1, 3), 4), ((0, 1, 4), 4), ((0, 1, 5), 4), ((0, 1, 6), 4), ((0, 2, 3), 4), ((0, 2, 4), 4), ((0, 2, 5), 4)]
+  size 4 subnets with a non-constant relation: 23 [((0, 1, 2, 3), 7), ((0, 1, 2, 4), 7), ((0, 1, 2, 5), 7), ((0, 1, 2, 6), 7), ((0, 1, 3, 4), 7), ((0, 1, 3, 5), 7), ((0, 1, 3, 6), 7), ((0, 1, 4, 5), 7)]
+  size 5 subnets with a non-constant relation: 18 [((0, 1, 2, 3, 4), 10), ((0, 1, 2, 3, 5), 12), ((0, 1, 2, 3, 6), 10), ((0, 1, 2, 4, 5), 10), ((0, 1, 2, 4, 6), 10), ((0, 1, 2, 5, 6), 10), ((0, 1, 3, 4, 5), 10), ((0, 1, 3, 4, 6), 10)]
+  size 6 subnets with a non-constant relation: 7 [((0, 1, 2, 3, 4, 5), 17), ((0, 1, 2, 3, 4, 6), 13), ((0, 1, 2, 3, 5, 6), 17), ((0, 1, 2, 4, 5, 6), 13), ((0, 1, 3, 4, 5, 6), 13), ((0, 2, 3, 4, 5, 6), 13), ((1, 2, 3, 4, 5, 6), 13)]
+  size 7 subnets with a non-constant relation: 1 [((0, 1, 2, 3, 4, 5, 6), 22)]
+violations of the stage inequalities (p = 3): 0
+transversals of the 7-net: 0  time 0.0
+6-subnet without class 0 : transversals 12  of which lines of the omitted class 12  time 0.0
+6-subnet without class 1 : transversals 12  of which lines of the omitted class 12  time 0.0
+6-subnet without class 2 : transversals 12  of which lines of the omitted class 12  time 0.0
+6-subnet without class 3 : transversals 12  of which lines of the omitted class 12  time 0.0
+6-subnet without class 4 : transversals 12  of which lines of the omitted class 12  time 0.0
+6-subnet without class 5 : transversals 12  of which lines of the omitted class 12  time 0.0
+6-subnet without class 6 : transversals 12  of which lines of the omitted class 12  time 0.0

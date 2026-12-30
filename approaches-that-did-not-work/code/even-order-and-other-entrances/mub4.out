@@ -1,0 +1,14 @@
+(a) 5 real MUBs in R^16: True
+(b) +-1 matrices: True  Hadamard: True  unbiased: True
+(c) #agree-all = (d + xy + yz + zx)/4 for all triples: {np.True_: 16384}
+(d) (number of positive pairwise products, sum x y z w) -> count
+    (1, 0) 456
+    (2, 0) 2784
+    (2, 16) 168
+    (3, -16) 480
+    (3, 0) 4560
+    (4, 0) 3888
+    (4, 16) 192
+    (5, 0) 2568
+    (6, 0) 1104
+    (6, 16) 184

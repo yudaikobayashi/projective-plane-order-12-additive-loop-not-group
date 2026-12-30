@@ -1,0 +1,8 @@
+q=2 N=7 per=24  mod3=0 mod9=6 v2=3
+q=3 N=13 per=3852  mod3=0 mod9=0 v2=2
+q=4 N=21 per=18534400  mod3=1 mod9=7 v2=12
+q=5 N=31 per=4598378639550 mod3=0 mod9=0
+
+real	1m12.939s
+user	0m0.030s
+sys	0m0.000s

@@ -163,6 +163,9 @@ every field except the node count, which was larger by one per case (the root). 
 intermediate and resume files, large dumps, SAT formulas, the larger proofs (listed in `certificates/notes.md`), and
 the outputs of abandoned attempts.
 
+[`approaches-that-did-not-work/`](approaches-that-did-not-work/): other approaches to order 12 (codes, a Lam-type search, counts of configurations, order 10 as a test case) that did not work,
+and why; the theorem does not depend on them.
+
 ## Reproducing
 
 ```

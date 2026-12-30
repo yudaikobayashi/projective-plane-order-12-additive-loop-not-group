@@ -1,0 +1,4 @@
+PG(2,9)   Fano 0.0000 (n=264774)  Desargues 0.9887 (n=149196)  Pappus 1.0000 (n=193645)
+Hall      Fano 0.2063 (n=264894)  Desargues 0.3928 (n=149451)  Pappus 0.2349 (n=194083)
+dualHall  Fano 0.2054 (n=265081)  Desargues 0.3950 (n=149573)  Pappus 0.2350 (n=193765)
+Hughes    Fano 0.1327 (n=264340)  Desargues 0.3786 (n=148993)  Pappus 0.2014 (n=193916)

@@ -1,0 +1,44 @@
+k=2 E=[(0, 1), (0, 2)] adj=1 disj=0 pred_log10=7.68 count=47785618 log10=7.68 time=2
+k=2 E=[(0, 1), (2, 3)] adj=0 disj=1 pred_log10=5.81 count=645248 log10=5.81 time=2
+k=3 E=[(0, 1), (0, 2), (1, 3)] adj=2 disj=1 pred_log10=7.28 count=17329800 log10=7.24 time=88
+k=3 E=[(0, 1), (3, 4), (0, 2)] adj=1 disj=2 pred_log10=5.41 count=194992 log10=5.29 time=6
+k=3 E=[(0, 1), (2, 3), (4, 5)] adj=0 disj=3 pred_log10=3.54 count=5696 log10=3.76 time=2
+k=6 E=[(0, 1), (2, 3), (0, 4), (0, 5), (0, 2), (0, 3)] adj=12 disj=3 pred_log10=-1.50 count=16 log10=1.20 time=10
+k=4 E=[(0, 1), (2, 4), (0, 3), (0, 2)] adj=4 disj=2 pred_log10=5.31 count=129241 log10=5.11 time=21
+k=4 E=[(0, 1), (4, 5), (0, 2), (0, 3)] adj=3 disj=3 pred_log10=3.44 count=2132 log10=3.33 time=6
+k=4 E=[(0, 1), (3, 4), (0, 2), (1, 2)] adj=3 disj=3 pred_log10=3.44 count=3070 log10=3.49 time=5
+k=6 E=[(0, 1), (2, 3), (0, 4), (1, 2), (0, 3), (0, 2)] adj=11 disj=4 pred_log10=-3.37 count=0 log10=-inf time=32
+k=4 E=[(0, 1), (2, 4), (1, 3), (0, 2)] adj=3 disj=3 pred_log10=3.44 count=1337 log10=3.13 time=21
+k=4 E=[(0, 1), (4, 5), (0, 2), (1, 3)] adj=2 disj=4 pred_log10=1.57 count=192 log10=2.28 time=5
+k=6 E=[(0, 1), (2, 5), (0, 3), (0, 4), (1, 2), (0, 2)] adj=10 disj=5 pred_log10=-5.24 count=0 log10=-inf time=15
+k=4 E=[(0, 1), (3, 4), (0, 2), (3, 5)] adj=2 disj=4 pred_log10=1.57 count=24 log10=1.38 time=9
+k=6 E=[(0, 1), (3, 4), (0, 2), (1, 2), (0, 3), (0, 4)] adj=10 disj=5 pred_log10=-5.24 count=0 log10=-inf time=15
+k=5 E=[(0, 1), (2, 3), (0, 4), (0, 2), (0, 3)] adj=8 disj=2 pred_log10=3.63 count=2672 log10=3.43 time=14
+k=5 E=[(0, 1), (2, 5), (0, 3), (0, 4), (0, 2)] adj=7 disj=3 pred_log10=1.76 count=118 log10=2.07 time=13
+k=6 E=[(0, 1), (3, 5), (0, 2), (0, 4), (1, 2), (0, 3)] adj=9 disj=6 pred_log10=-7.11 count=0 log10=-inf time=29
+k=6 E=[(0, 1), (2, 5), (0, 3), (0, 4), (1, 5), (0, 2)] adj=9 disj=6 pred_log10=-7.11 count=0 log10=-inf time=14
+k=5 E=[(0, 1), (2, 4), (0, 3), (1, 2), (0, 2)] adj=7 disj=3 pred_log10=1.76 count=38 log10=1.58 time=26
+k=6 E=[(0, 1), (2, 4), (0, 3), (1, 2), (1, 3), (0, 2)] adj=10 disj=5 pred_log10=-5.24 count=0 log10=-inf time=15
+k=6 E=[(0, 1), (4, 5), (0, 2), (1, 3), (0, 3), (1, 2)] adj=8 disj=7 pred_log10=-8.98 count=0 log10=-inf time=4
+k=5 E=[(0, 1), (3, 4), (0, 2), (1, 2), (0, 3)] adj=6 disj=4 pred_log10=-0.11 count=4 log10=0.60 time=25
+k=6 E=[(0, 1), (2, 5), (0, 3), (1, 4), (0, 2), (1, 2)] adj=9 disj=6 pred_log10=-7.11 count=0 log10=-inf time=15
+k=5 E=[(0, 1), (4, 5), (0, 2), (0, 3), (1, 2)] adj=5 disj=5 pred_log10=-1.98 count=14 log10=1.15 time=12
+k=6 E=[(0, 1), (3, 4), (0, 2), (1, 2), (0, 3), (1, 4)] adj=9 disj=6 pred_log10=-7.11 count=0 log10=-inf time=15
+k=5 E=[(0, 1), (2, 4), (0, 3), (2, 5), (0, 2)] adj=6 disj=4 pred_log10=-0.11 count=4 log10=0.60 time=12
+k=6 E=[(0, 1), (3, 5), (0, 2), (1, 4), (0, 3), (1, 2)] adj=8 disj=7 pred_log10=-8.98 count=0 log10=-inf time=29
+k=5 E=[(0, 1), (2, 4), (0, 3), (1, 4), (0, 2)] adj=6 disj=4 pred_log10=-0.11 count=0 log10=-inf time=27
+k=6 E=[(0, 1), (3, 4), (0, 2), (3, 5), (1, 2), (0, 3)] adj=8 disj=7 pred_log10=-8.98 count=0 log10=-inf time=14
+k=5 E=[(0, 1), (2, 5), (0, 3), (1, 4), (0, 2)] adj=5 disj=5 pred_log10=-1.98 count=0 log10=-inf time=24
+k=5 E=[(0, 1), (4, 5), (0, 2), (0, 3), (1, 4)] adj=5 disj=5 pred_log10=-1.98 count=0 log10=-inf time=12
+k=6 E=[(0, 1), (3, 4), (0, 2), (4, 5), (1, 2), (0, 3)] adj=7 disj=8 pred_log10=-10.85 count=0 log10=-inf time=28
+k=5 E=[(0, 1), (3, 4), (0, 2), (3, 5), (1, 2)] adj=4 disj=6 pred_log10=-3.85 count=0 log10=-inf time=6
+k=5 E=[(0, 1), (2, 3), (4, 5), (0, 2), (1, 3)] adj=4 disj=6 pred_log10=-3.85 count=0 log10=-inf time=5
+k=6 E=[(0, 1), (2, 4), (0, 3), (1, 5), (0, 2), (1, 4)] adj=8 disj=7 pred_log10=-8.98 count=0 log10=-inf time=15
+k=5 E=[(0, 1), (2, 4), (1, 3), (0, 2), (3, 4)] adj=5 disj=5 pred_log10=-1.98 count=0 log10=-inf time=12
+k=5 E=[(0, 1), (2, 4), (3, 5), (0, 2), (1, 3)] adj=4 disj=6 pred_log10=-3.85 count=0 log10=-inf time=10
+k=6 E=[(0, 1), (2, 4), (0, 3), (1, 4), (0, 2), (3, 4)] adj=9 disj=6 pred_log10=-7.11 count=0 log10=-inf time=15
+k=6 E=[(0, 1), (2, 4), (3, 5), (0, 2), (1, 4), (0, 3)] adj=7 disj=8 pred_log10=-10.85 count=0 log10=-inf time=23
+k=6 E=[(0, 1), (2, 4), (0, 3), (4, 5), (0, 2), (1, 4)] adj=8 disj=7 pred_log10=-8.98 count=0 log10=-inf time=26
+k=6 E=[(0, 1), (2, 5), (0, 3), (1, 4), (4, 5), (0, 2)] adj=7 disj=8 pred_log10=-10.85 count=0 log10=-inf time=26
+k=6 E=[(0, 1), (3, 4), (0, 2), (3, 5), (1, 2), (4, 5)] adj=6 disj=9 pred_log10=-12.72 count=0 log10=-inf time=3
+k=6 E=[(0, 1), (2, 4), (3, 5), (0, 2), (1, 3), (4, 5)] adj=6 disj=9 pred_log10=-12.72 count=0 log10=-inf time=11

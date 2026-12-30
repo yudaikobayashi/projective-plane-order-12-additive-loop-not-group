@@ -1,0 +1,16 @@
+0 k=0 cols=21 rank_5=20 generic=21 rank_2=20
+0 k=1 cols=30 rank_5=28 generic=29 rank_2=28
+0 k=2 cols=39 rank_5=36 generic=37 rank_2=36
+0 k=3 cols=48 rank_5=44 generic=45 rank_2=44
+1 k=0 cols=21 rank_5=20 generic=21 rank_2=20
+1 k=1 cols=30 rank_5=28 generic=29 rank_2=28
+1 k=2 cols=39 rank_5=36 generic=37 rank_2=36
+1 k=3 cols=48 rank_5=44 generic=45 rank_2=44
+2 k=0 cols=21 rank_5=20 generic=21 rank_2=20
+2 k=1 cols=30 rank_5=28 generic=29 rank_2=28
+2 k=2 cols=39 rank_5=36 generic=37 rank_2=36
+2 k=3 cols=48 rank_5=44 generic=45 rank_2=44
+3 k=0 cols=21 rank_5=20 generic=21 rank_2=20
+3 k=1 cols=30 rank_5=28 generic=29 rank_2=28
+3 k=2 cols=39 rank_5=36 generic=37 rank_2=36
+3 k=3 cols=48 rank_5=44 generic=45 rank_2=44
